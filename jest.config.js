@@ -1,5 +1,5 @@
 module.exports = {
-  // Uncomment this when you begin testing w/in-memory database
-  // preset: '@shelf/jest-mongodb',
+  // Use an in-memory MongoDB server for tests to avoid persistent state
+  preset: '@shelf/jest-mongodb',
   testEnvironment: 'node',
 };
